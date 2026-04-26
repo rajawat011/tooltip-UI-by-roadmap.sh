@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.flex-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    position: relative;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.no-syle {
+    list-style: none;
+    padding-right: 15px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+li::marker {
+    color: #a9d3ff;;
+}
+
+
+.info {
+    height: 65px;
+    padding: 0 30px;
+    background-color: black;
+    font-size: 22px;
+    font-weight: 500;
+    color: white;
+    border-radius: 20px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+
+.ghost {
+    visibility: hidden;
+    font-size: 22px;
+    height: 50px;
+    padding: 30px 50px;
+    border-radius: 20px;
+    width: 50%;
+    background-color: palegoldenrod;
+}
+
+.info p {
+    margin: 20px 0 ;
+}
+
+.triangle {
+    display: block;
+    height: 20px;
+    width: 22px;
+    background-color: black;
+    position: absolute;
+    top: 53px;
+    transform: rotate(45deg);
+    border-radius: 2px;
+   
+}
+
+.hidden {
+    display: none;
+}
+
+body:has(#home:hover) #info {
+    display: inherit;
+    position: absolute;
+    left: 10%;
+    top: 0%;
+}
+
+body:has(#projects:hover) #info {
+    display: inherit;
+    position: absolute;
+    top: 0%;
+}
+
+body:has(#blog:hover) #info {
+    display: inherit;
+    position: absolute;
+    right: 10%;
+    top: 0%;
+}
